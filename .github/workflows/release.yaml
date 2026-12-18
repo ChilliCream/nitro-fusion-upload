@@ -15,6 +15,6 @@ permissions:
 
 jobs:
   update:
-    uses: ChilliCream/nitro-github-actions/.github/workflows/update-cli-version.yaml@637a996105bb4c2b27adb0e5e0818ecfd8aab402
+    uses: ChilliCream/nitro-github-actions/.github/workflows/update-cli-version.yaml@9420dbb87f1109797e5428bc4c4e223572acdbab
     with:
       version: ${{ inputs.version }}
